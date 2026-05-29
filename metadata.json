@@ -1,0 +1,6 @@
+{
+  "name": "Aprende Español - Իսպաներենի Ուսուցում",
+  "description": "Ինտերակտիվ իսպաներենի ուսուցման ծրագիր հայախոսների համար (A1 մակարդակ)։ Ներառում է երկխոսություններ, արտասանություն, բառապաշար և 6 զարգացնող խաղեր։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
